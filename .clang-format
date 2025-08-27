@@ -1,0 +1,5 @@
+---
+BasedOnStyle: llvm
+IndentWidth: 4
+SortIncludes: false
+ColumnLimit: 80
